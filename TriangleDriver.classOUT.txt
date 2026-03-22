@@ -1,0 +1,25 @@
+First Triangle
+--------------
+Triangle name is: Unknown
+Triangle base: 0.0
+Triangle height: 0.0
+The area is 0.0
+Triangle name is: Tri1
+Triangle base: 5.0
+Triangle height: 6.0
+The area is 15.0
+Second Triangle
+--------------
+Triangle name is: Tri2
+Triangle base: 7.3
+Triangle height: 8.3
+The area is 30.3
+Third Triangle
+--------------
+Enter Triangle name: Tri3
+Enter Triangle base: 8.5
+Enter Triangle height: 10.3
+Triangle name is: Tri3
+Triangle base: 8.5
+Triangle height: 10.3
+The area is 43.8
